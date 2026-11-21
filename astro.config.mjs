@@ -90,7 +90,7 @@ export default defineConfig({
 			{
 				tag: 'script',
 				attrs: {
-					src: 'https://analytics.bryanhogan.me/script.js',
+					src: 'https://stats.bryanhogan.me/script.js',
 					'data-website-id': '6ce4393c-8e8b-4b83-80a4-c4fca4718e5b',
 					defer: true,
 				},
